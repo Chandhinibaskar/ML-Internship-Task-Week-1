@@ -20,7 +20,7 @@ Titanic dataset, loaded directly with seaborn (`sns.load_dataset('titanic')`). I
 Python, pandas, matplotlib, seaborn, Google Colab
 
 ## How to run
-Open `week1_titanic_exploration.ipynb` in Google Colab or Jupyter Notebook and run all cells from top to bottom.
+Open `ml-internship-week1.ipynb` in Google Colab or Jupyter Notebook and run all cells from top to bottom.
 
 ## Author
 Chandhini Baskar
